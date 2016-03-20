@@ -1,7 +1,7 @@
 Welcome to the MARS-Curiosity wiki!
 
-1. Introduction
-1. Getting started
+1. [[Introduction|Introduction]]
+1. [[Getting started|GetStarted]]
 1. Hello, World!
 1. Basic functionalities
 1. MessageBodyWriter mechanism
@@ -10,5 +10,5 @@ Welcome to the MARS-Curiosity wiki!
 1. The Client Library
 1. Datasets
 
-- Roadmap
-- Resources
+- [[Roadmap|Roadmap]]
+- [[Resources|Resources]]
