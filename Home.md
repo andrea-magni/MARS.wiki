@@ -1,4 +1,7 @@
-Welcome to the MARS-Curiosity wiki!
+![MARS-Curiosity](https://raw.githubusercontent.com/andrea-magni/MARS/master/media/logo_d_nb_t_512.png)
+
+
+#Welcome to the MARS-Curiosity wiki!
 
 1. [[Introduction|Introduction]]
 1. [[Getting started|GetStarted]]
