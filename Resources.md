@@ -1,3 +1,6 @@
+#General
 - [MARS-Curiosity Google+ Community](https://plus.google.com/communities/109223723982639531185)
-
 - [Andrea Magni's Blog posts](http://www.andreamagni.eu/wp/tags/mars-curiosity)
+
+#Videos and tutorials
+- Getting started [Video](http://www.youtube.com/watch?v=sIutszQgpQA) - [Slides](https://docs.google.com/presentation/d/18V4Q0WOeDnFqZqCVxL_HaIy7oUdLGka7fOYcZ7alE_0/pub?start=false&loop=false&delayms=5000)
