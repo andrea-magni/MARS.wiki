@@ -5,7 +5,7 @@
 
 1. [[Introduction|Introduction]]
 1. [[Getting started|GetStarted]]
-1. [[Hello, World!|HelloWorld]]
+1. [[Hello, World!|Hello,-World!]]
 1. Basic functionalities
 1. MessageBodyWriter mechanism
 1. Authentication/Authorization
