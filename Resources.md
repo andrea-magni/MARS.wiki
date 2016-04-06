@@ -5,4 +5,4 @@
 #Videos and tutorials
 - Getting started [Video](http://www.youtube.com/watch?v=sIutszQgpQA) - [Slides](https://docs.google.com/presentation/d/18V4Q0WOeDnFqZqCVxL_HaIy7oUdLGka7fOYcZ7alE_0/pub?start=false&loop=false&delayms=5000)
 - Hello, World! [Video](https://www.youtube.com/watch?v=sD0aJlF85zg) - [Slides](https://docs.google.com/presentation/d/1DZyiyLOS6ZhhMVY308Z0VHEz85c843uG0fHMuYlj3fM/pub?start=false&loop=false&delayms=5000)
-- Parameters! [Video](https://www.youtube.com/watch?v=sD0aJlF85zg) - [Slides](https://docs.google.com/presentation/d/1YZ5mrMsOyAbvu7GBGf0CdghOSkxaUDgFHgavCoXTTSI/pub?start=false&loop=false&delayms=5000)
+- Parameters [Video](https://www.youtube.com/watch?v=sD0aJlF85zg) - [Slides](https://docs.google.com/presentation/d/1YZ5mrMsOyAbvu7GBGf0CdghOSkxaUDgFHgavCoXTTSI/pub?start=false&loop=false&delayms=5000)
