@@ -1,7 +1,7 @@
-Last update: March, 2016.
+Last update: April, 2016.
 
 ### Major functionalities:
-- [ ] Fix the MARS Client library (JWT changes)
+- [x] Fix the MARS Client library (JWT changes)
 - [ ] Refactor the MARS Client library (separate core from components)
 - [ ] Move Token handling to a plugin
 - [ ] Deploy server as a Windows service
@@ -16,7 +16,7 @@ Last update: March, 2016.
 - [ ] Cache mechanisms support
 
 ### Minor functionalities:
-- [ ] Parameters JSON persistence
+- [x] Parameters JSON persistence
 - [ ] Enable emission of API schema and information
 - [ ] Provide an example of high scability (multiple application servers, possibly with a session persistence server node)
 - [ ] Fix the static webserver extension
