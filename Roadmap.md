@@ -1,4 +1,4 @@
-Last update: April, 2016.
+Last update: August, 2016.
 
 ### Major functionalities:
 - [x] Fix the MARS Client library (JWT changes)
@@ -8,7 +8,7 @@ Last update: April, 2016.
 - [ ] Improve error management (server side)
 - [ ] Improve error management (client side)
 - [ ] Enable parallel requests from client library
-- [ ] Readers (automatic deserialization from http request body and parameters)
+- [x] Readers (automatic deserialization from http request body and parameters)
 - [ ] Deploy server as Apache module
 - [ ] Deploy server as IIS ISAPI module 
 - [ ] Implement a session persistence mechanism (server-side)
