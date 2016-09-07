@@ -7,3 +7,7 @@
 - added some utilities (i.e. Parameters support) and shortcuts
 - added Engine registry
 - restructured Source folder (unique folder now)
+### Since August 2016
+- heavy refactoring of invocation mechanism
+- added MessageBodyReader mechanism
+- metadata support and emission
