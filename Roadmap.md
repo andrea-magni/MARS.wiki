@@ -17,7 +17,7 @@ Last update: August, 2016.
 
 ### Minor functionalities:
 - [x] Parameters JSON persistence
-- [ ] Enable emission of API schema and information
+- [x] Enable emission of API schema and information
 - [ ] Provide an example of high scability (multiple application servers, possibly with a session persistence server node)
 - [ ] Fix the static webserver extension
 
