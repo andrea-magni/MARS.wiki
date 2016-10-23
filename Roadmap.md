@@ -6,8 +6,8 @@ Last update: August, 2016.
 - [ ] Move Token handling to a plugin
 - [ ] Deploy server as a Windows service
 - [ ] Improve error management (server side)
-- [ ] Improve error management (client side)
-- [ ] Enable parallel requests from client library
+- [x] Improve error management (client side)
+- [x] Enable parallel requests from client library
 - [x] Readers (automatic deserialization from http request body and parameters)
 - [ ] Deploy server as Apache module
 - [ ] Deploy server as IIS ISAPI module 
