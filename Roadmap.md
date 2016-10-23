@@ -1,4 +1,4 @@
-Last update: August, 2016.
+Last update: October, 2016.
 
 ### Major functionalities:
 - [x] Fix the MARS Client library (JWT changes)
