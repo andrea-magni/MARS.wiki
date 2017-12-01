@@ -3,7 +3,7 @@ Last update: December, 2016.
 ### Major functionalities:
 - [x] Fix the MARS Client library (JWT changes)
 - [ ] Refactor the MARS Client library (separate core from components)
-- [ ] Move Token handling to a plugin
+- [x] Move Token handling to a plugin
 - [x] Deploy server as a Windows service
 - [ ] Improve error management (server side)
 - [x] Improve error management (client side)
